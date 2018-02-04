@@ -33,3 +33,9 @@ Chat UI Libraries
 Page Curl Libraries
 
 [https://github.com/eschao/android-PageFlip](https://github.com/eschao/android-PageFlip)
+
+
+Design REference Apps
+
+
+[https://github.com/ccrama/Slide](https://github.com/ccrama/Slide)
